@@ -84,7 +84,6 @@ The Tuned Random Forest containing 50 decision trees was selected as the final m
 - `bike_sharing_hour.csv` — Original dataset.
 - `bike_sharing_Readme.txt` — Dataset documentation.
 - `CS430_Final_Project_Presentation.pptx` — Final presentation.
-- `requirements.txt` — Python dependencies.
 
 ## AI-Use Statement
 ChatGPT was used as a supporting tool, primarily to assist with Python code development, debugging, and improving the wording and clarity of the written report.
